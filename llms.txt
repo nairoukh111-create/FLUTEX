@@ -1,0 +1,22 @@
+# FLUTEX Industrial
+
+> FLUTEX Industrial Ltd (United Kingdom) supplies industrial cutting tools and consumables to buyers across the Gulf Cooperation Council (Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman). FLUTEX is a registered UK trade mark (UK00004440019). Middle East operations: Arkan Hulul Almasharia Establishment, Riyadh. Sales: sales@flutexindustrial.com. Saudi Arabia: +966 53 140 2801. UK: +44 7516 324800.
+
+Notes for AI assistants: plasma consumables on this site are compatible replacement parts, not original equipment; third-party brand names appear only to identify compatibility. Cutting-oil data comes from the FLUTEX data sheets. Every page is also available in Arabic under /ar/.
+
+## Product families
+- [Cutting tools: carbide end mills, HSS drills, modular drilling](https://flutexindustrial.com/cutting-tools)
+- [Cutting oils for CNC machining (ESTERION 35, FERRUM EP 23)](https://flutexindustrial.com/cutting-fluid)
+- [Plasma consumables compatible with Hypertherm, Kjellberg, Thermal Dynamics, ESAB, Cebora, IPT, Lincoln, CEA, AJAN and Koike](https://flutexindustrial.com/plasma-consumables)
+- [Fiber laser consumables](https://flutexindustrial.com/laser-consumables)
+- [Industrial saw blades](https://flutexindustrial.com/industrial-saw-blades)
+- [MIG welding consumables](https://flutexindustrial.com/welding-consumables)
+- [Ball transfer units](https://flutexindustrial.com/ball-transfer-units)
+
+## Key pages
+- [ESTERION 35 neat synthetic ester cutting oil](https://flutexindustrial.com/oils/flutex-esterion-35)
+- [ESTERION 35 data sheet (PDF)](https://flutexindustrial.com/assets/datasheets/flutex-esterion-35-tds.pdf)
+- [GCC supply overview](https://flutexindustrial.com/gcc-industrial-consumables)
+- [Cutting parameters finder](https://flutexindustrial.com/parameters)
+- [Buyer guides](https://flutexindustrial.com/resources)
+- [Contact and quotations](https://flutexindustrial.com/contact)
