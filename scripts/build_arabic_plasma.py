@@ -86,7 +86,7 @@ def page(title, desc, ar_url, en_url, body, lds):
         f"<title>{E(title)}</title>"
         f'<meta name="description" content="{E(desc)}"/>'
         f'<link rel="canonical" href="{ar_url}"/>'
-        f'<link rel="alternate" hreflang="ar-SA" href="{ar_url}"/>'
+        f'<link rel="alternate" hreflang="ar" href="{ar_url}"/>'
         f'<link rel="alternate" hreflang="en" href="{en_url}"/>'
         f'<link rel="alternate" hreflang="x-default" href="{en_url}"/>'
         '<meta name="robots" content="index,follow,max-image-preview:large"/>'
@@ -114,7 +114,7 @@ def faq_block(qa):
 
 
 def faq_ld(qa):
-    return {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar-SA",
+    return {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar",
             "mainEntity": [{"@type": "Question", "name": q,
                             "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
 
@@ -216,7 +216,7 @@ def system_page(it, en_slug):
 
     lds = [
         {"@context": "https://schema.org", "@type": "WebPage", "name": title,
-         "description": desc, "url": ar_url, "inLanguage": "ar-SA"},
+         "description": desc, "url": ar_url, "inLanguage": "ar"},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": f"{BASE}/ar/"},
             {"@type": "ListItem", "position": 2, "name": "المنتجات", "item": f"{BASE}/ar/products"},
@@ -284,7 +284,7 @@ def brand_page(brand, items, en_slug):
     )
     lds = [
         {"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
-         "description": desc, "url": ar_url, "inLanguage": "ar-SA"},
+         "description": desc, "url": ar_url, "inLanguage": "ar"},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": f"{BASE}/ar/"},
             {"@type": "ListItem", "position": 2, "name": "مستهلكات البلازما",
@@ -340,7 +340,7 @@ def main():
         if "hreflang" in h:
             continue
         tags = (f'<link rel="alternate" hreflang="en" href="{BASE}/plasma/{slug}"/>'
-                f'<link rel="alternate" hreflang="ar-SA" href="{BASE}/ar/plasma/{slug}"/>'
+                f'<link rel="alternate" hreflang="ar" href="{BASE}/ar/plasma/{slug}"/>'
                 f'<link rel="alternate" hreflang="x-default" href="{BASE}/plasma/{slug}"/>')
         h = h.replace("</head>", tags + "</head>", 1)
         open(f, "w", encoding="utf-8").write(h)
