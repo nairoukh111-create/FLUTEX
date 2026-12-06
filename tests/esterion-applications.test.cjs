@@ -29,7 +29,7 @@ for(const [file,locale] of [['oils/flutex-esterion-35.html','en'],['ar/oils/flut
 });
 test('ESTERION application page sitemaps remain bilingual',()=>{
  const map=read('sitemap.xml');
- for(const locale of ['','ar/'])assert.ok(map.includes('<loc>https://flutexindustrial.com/'+locale+'oils/flutex-esterion-35</loc><lastmod>2026-11-23</lastmod>'));
+ for(const locale of ['','ar/'])assert.ok(map.includes('<loc>https://flutexindustrial.com/'+locale+'oils/flutex-esterion-35</loc><lastmod>2026-12-06</lastmod>'));
 });
 
 test('ESTERION all published machining terms appear in EN/AR pages without changing the matrix',()=>{
