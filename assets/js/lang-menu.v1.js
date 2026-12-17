@@ -2,11 +2,13 @@
 // Arabic and English are real versions; the other entries open the English page.
 (function () {
   var link = document.querySelector('a.lang-switch');
-  if (!link) return;
+  var actions = document.querySelector('.nav-actions');
+  if (!link && !actions) return;
+  // Pages with no Arabic twin have no link: "Arabic" then opens the Arabic home page.
   var isArabic = document.documentElement.lang === 'ar';
   var here = location.pathname + location.search;
-  var english = isArabic ? link.getAttribute('href') : here;
-  var arabic = isArabic ? here : link.getAttribute('href');
+  var english = isArabic && link ? link.getAttribute('href') : here;
+  var arabic = isArabic ? here : link ? link.getAttribute('href') : '/ar/';
 
   var style = document.createElement('style');
   style.textContent =
@@ -56,5 +58,6 @@
 
   box.appendChild(button);
   box.appendChild(list);
-  link.replaceWith(box);
+  if (link) link.replaceWith(box);
+  else actions.prepend(box);
 })();
