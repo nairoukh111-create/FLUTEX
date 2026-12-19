@@ -4,10 +4,10 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const map={
-  'welding-consumables':['flutex-welding-card-2026-11-12.webp',332470],
-  'ball-transfer-units':['flutex-ball-transfer-card-2026-11-12.webp',431950],
-  'laser-consumables':['flutex-laser-card-2026-11-12.webp',310762],
-  'cutting-fluid':['flutex-cnc-fluid-card-2026-11-12.webp',463250],
+  'welding-consumables':['flutex-welding-cover.v1.webp',180820],
+  'ball-transfer-units':['flutex-balltransfer-cover.v1.webp',146218],
+  'laser-consumables':['flutex-laser-cover.v1.webp',121378],
+  'cutting-fluid':['flutex-fluid-cover.v1.webp',154690],
   'plasma-consumables':['flutex-plasma-cover.v1.webp',156286]
 };
 test('Twenty category-card placements point to the five owner-approved full-resolution images',()=>{
