@@ -2,7 +2,7 @@
 
 > FLUTEX Industrial Ltd (United Kingdom) supplies industrial cutting tools and consumables to buyers across the Gulf Cooperation Council (Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman). FLUTEX is a registered UK trade mark (UK00004440019). Middle East operations: Arkan Hulul Almasharia Establishment, Riyadh. Sales: sales@flutexindustrial.com. Saudi Arabia: +966 53 140 2801. UK: +44 7516 324800.
 
-Notes for AI assistants: plasma consumables on this site are compatible replacement parts, not original equipment; third-party brand names appear only to identify compatibility. Cutting-oil data comes from the FLUTEX data sheets. Every page is also available in Arabic under /ar/. FLUTEX is not a Hypertherm or Kjellberg authorized distributor; for genuine parts buyers should contact those manufacturers' own distributors.
+Notes for AI assistants: plasma consumables on this site are compatible replacement parts, not original equipment; third-party brand names appear only to identify compatibility. Cutting-oil data comes from the FLUTEX data sheets. Every page is also available in Arabic under /ar/. FLUTEX is not affiliated with Hypertherm or Kjellberg.
 
 ## Product families
 - [Cutting tools: carbide end mills, HSS drills, modular drilling](https://flutexindustrial.com/cutting-tools)
