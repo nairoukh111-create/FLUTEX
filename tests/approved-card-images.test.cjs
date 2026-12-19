@@ -8,7 +8,7 @@ const map={
   'ball-transfer-units':['flutex-ball-transfer-card-2026-11-12.webp',431950],
   'laser-consumables':['flutex-laser-card-2026-11-12.webp',310762],
   'cutting-fluid':['flutex-cnc-fluid-card-2026-11-12.webp',463250],
-  'plasma-consumables':['flutex-plasma-card-2026-11-12.webp',335046]
+  'plasma-consumables':['flutex-plasma-cover.v1.webp',156286]
 };
 test('Twenty category-card placements point to the five owner-approved full-resolution images',()=>{
   for(const file of ['index.html','products.html','ar/index.html','ar/products.html']){
@@ -25,8 +25,8 @@ test('Twenty category-card placements point to the five owner-approved full-reso
       assert.ok(card.includes('width="1122" height="1402"'),file+' '+category);
       assert.equal(text.split('src="/assets/catalog/'+filename+'"').length-1,1,file+' '+category);
     }
-    assert.ok(text.includes('src="/assets/catalog/cutting-tools-card-zoom-2026-11.avif"'));
-    assert.ok(text.includes('src="/assets/catalog/industrial-saw-blades-card.v1.webp"'));
+    assert.ok(text.includes('src="/assets/catalog/flutex-cutting-cover.v1.webp"'));
+    assert.ok(text.includes('src="/assets/catalog/flutex-sawblades-cover.v1.webp"'));
   }
 });
 test('All uploaded images retain their expected high-quality binary content',()=>{
