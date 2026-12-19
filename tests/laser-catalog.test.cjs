@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.join(__dirname, '..');
 const text = file => fs.readFileSync(path.join(root, file), 'utf8');
-const img = '/assets/catalog/flutex-laser-cover.v1.webp';
+const img = '/assets/catalog/flutex-laser-cover.v2.webp';
 
 test('Bilingual laser catalog preserves visible part coverage, filtering and supplier anonymity', () => {
   for (const file of ['laser-consumables.html', 'ar/laser-consumables.html']) {
