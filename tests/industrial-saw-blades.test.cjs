@@ -18,8 +18,8 @@ test('Industrial saw blades catalog includes 35 families and interactive control
 test('Saw category adds seventh card while retired groups remain removed',()=>{
  for(const file of ['index.html','products.html','ar/index.html','ar/products.html']){
  const h=read(file);
- assert.equal((h.match(/class="catalog-home-card"/g)||[]).length,7,file);
- assert.deepEqual([...h.matchAll(/class="category-no">(\d{2}) \/ 07/g)].map(x=>x[1]),['01','02','03','04','05','06','07'],file);
+ assert.equal((h.match(/class="catalog-home-card"/g)||[]).length,8,file);
+ assert.deepEqual([...h.matchAll(/class="category-no">(\d{2}) \/ 08/g)].map(x=>x[1]),['01','02','03','04','05','06','07','08'],file);
  assert.match(h,/href="\/(?:ar\/)?industrial-saw-blades"/);
  assert.doesNotMatch(h,/href="\/(?:ar\/)?cnc-tools"|href="\/(?:ar\/)?special-tools"/);
  }

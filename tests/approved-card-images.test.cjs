@@ -13,7 +13,7 @@ const map={
 test('Twenty category-card placements point to the five owner-approved full-resolution images',()=>{
   for(const file of ['index.html','products.html','ar/index.html','ar/products.html']){
     const text=fs.readFileSync(path.join(root,file),'utf8');
-    assert.equal((text.match(/class="catalog-home-card"/g)||[]).length,7,file);
+    assert.equal((text.match(/class="catalog-home-card"/g)||[]).length,8,file);
     for(const [category,[filename]] of Object.entries(map)){
       const route=(file.startsWith('ar/')?'/ar/':'/')+category;
       const open='<a class="catalog-home-card" href="'+route+'">';
