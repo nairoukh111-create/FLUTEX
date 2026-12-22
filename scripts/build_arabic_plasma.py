@@ -133,7 +133,7 @@ def system_page(it, en_slug):
     n = len(refs)
     ar_url = f"{BASE}/ar/plasma/{en_slug}"
     en_url = f"{BASE}/plasma/{en_slug}"
-    title = f"مستهلكات بلازما {sysname} متوافقة – {brand} | FLUTEX"
+    title = f"مستهلكات بلازما {sysname} في السعودية والإمارات وقطر والكويت والبحرين وعُمان | متوافقة مع {brand} | FLUTEX"
     desc = (f"قطع غيار بلازما متوافقة لنظام {brand} {sysname}: {arjoin(comps[:5])}. "
             f"تغطية {n} رقم مرجع أصلي. أرسل رقم القطعة لعرض سعر من FLUTEX.")
 
