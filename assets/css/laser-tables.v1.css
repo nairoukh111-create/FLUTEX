@@ -1,0 +1,13 @@
+.lt-section{scroll-margin-top:80px}
+.lt-section h2{font-size:clamp(28px,3.6vw,42px);margin:8px 0 14px}
+.lt-section h3{font-size:19px;margin:34px 0 12px}
+.lt-section p{max-width:760px;line-height:1.8;color:#555f69}
+.lt-wrap{overflow-x:auto;background:#fff;border:1px solid #e1e5e9;border-radius:14px}
+.lt{width:100%;border-collapse:collapse;font-size:13px;color:#151a1f}
+.lt th{background:#12283c;color:#fff;font-size:11px;text-align:start;padding:12px;white-space:nowrap}
+.lt td{padding:10px 12px;border-top:1px solid #e9edf0;text-align:start;vertical-align:top}
+.lt td:first-child{font-weight:800;white-space:nowrap}
+.lt tbody tr:nth-child(even){background:#f7f9fa}
+.lt a{font-weight:800;color:#12283c;text-decoration:underline;white-space:nowrap}
+.lt-note{font-size:12px}
+.laser-item-en{font-size:11px;color:#6c747d;margin:0 0 8px;text-align:right}
